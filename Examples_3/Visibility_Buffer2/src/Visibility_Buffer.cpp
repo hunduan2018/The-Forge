@@ -321,6 +321,9 @@ GpuCmdRing        gGraphicsCmdRing = {};
 Queue*     pComputeQueue = NULL;
 GpuCmdRing gComputeCmdRing = {};
 
+Queue* pCopyQueue = NULL;
+GpuCmdRing gCopyCmdRing = {};
+
 DescriptorSet* pDescriptorSetPersistent = NULL;
 DescriptorSet* pDescriptorSetPerFrame = NULL;
 DescriptorSet* pDescriptorSetDisplayPerDraw = NULL;
